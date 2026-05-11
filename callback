@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Instagram Callback</title>
+</head>
+<body>
+  <h1>Instagram Code</h1>
+  <textarea id="code" style="width:100%;height:200px;"></textarea>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    document.getElementById("code").value = params.get("code") || location.href;
+  </script>
+</body>
+</html>
